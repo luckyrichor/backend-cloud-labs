@@ -17,8 +17,7 @@
 | 本仓库的指引、约定、边界、分工方式 | 本仓库 `AGENTS.md` |
 | 环境、机器、工具链、跨平台的坑 | `workplan-docs/环境与踩坑记录.md` |
 | 已经发生的进展、验证结果、失败与返工 | 本仓库 `docs/progress.md` |
-| 关键设计取舍及其理由（面试要讲的） | 本仓库 `docs/design-decisions.md` |
+| 关键设计取舍及其理由 | 本仓库 `docs/design-decisions.md` |
 | 排期、工时预算、里程碑 | `workplan-docs/总节奏表.md` |
-| 岗位要求本身 | `workplan-docs/岗位要求原文.md`（唯一事实来源，不要在别处改写） |
 
 拿不准就写进本仓库的 `AGENTS.md`，**但不要写进本文件**。
